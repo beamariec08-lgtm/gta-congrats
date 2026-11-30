@@ -1,0 +1,744 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VICE CITY QUOTA: 8,000 BD | Mission Passed Celebration</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Authentic GTA Pricedown Font + Google Fonts Fallback -->
+    <link rel="stylesheet" href="https://fonts.cdnfonts.com/css/pricedown">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Bebas+Neue&family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        gta: ['Pricedown Bl', 'Pricedown', 'Anton', 'Impact', 'sans-serif'],
+                        bebas: ['Bebas Neue', 'sans-serif'],
+                        mono: ['JetBrains Mono', 'monospace'],
+                    },
+                    colors: {
+                        vice: {
+                            bg: '#090412',
+                            card: '#130824',
+                            pink: '#ff2a85',
+                            cyan: '#00f0ff',
+                            orange: '#ff9e00',
+                            green: '#39ff14',
+                            gold: '#ffd166'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            background-color: #090412;
+            color: #ffffff;
+            background-image: 
+                radial-gradient(circle at 80% 15%, rgba(255, 42, 133, 0.22) 0%, transparent 42%),
+                radial-gradient(circle at 18% 25%, rgba(0, 240, 255, 0.16) 0%, transparent 45%),
+                radial-gradient(circle at 50% 85%, rgba(255, 158, 0, 0.15) 0%, transparent 50%);
+        }
+
+        /* Iconic GTA Pricedown Heavy Outlined Text */
+        .gta-outline {
+            -webkit-text-stroke: 2px #090412;
+            paint-order: stroke fill;
+            text-shadow:
+                -3px -3px 0 #090412,
+                 3px -3px 0 #090412,
+                -3px  3px 0 #090412,
+                 3px  3px 0 #090412,
+                 0px  6px 18px rgba(0, 0, 0, 0.9);
+        }
+
+        .gta-mission-text {
+            font-family: 'Pricedown Bl', 'Pricedown', 'Anton', 'Impact', sans-serif;
+            text-transform: lowercase;
+            letter-spacing: 0.02em;
+            background: linear-gradient(180deg, #fff6cc 0%, #ffbe0b 52%, #ff8500 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            -webkit-text-stroke: 3px #090412;
+            paint-order: stroke fill;
+            filter: drop-shadow(0 5px 0 #090412) drop-shadow(0 0 26px rgba(255, 190, 11, 0.65));
+        }
+
+        /* Subtle Retro Synthwave Scanlines */
+        .vice-scanlines {
+            background: linear-gradient(
+                to bottom,
+                rgba(255, 255, 255, 0),
+                rgba(255, 255, 255, 0) 50%,
+                rgba(0, 0, 0, 0.18) 50%,
+                rgba(0, 0, 0, 0.18)
+            );
+            background-size: 100% 4px;
+        }
+
+        /* Floating +300 BD GTA HUD Popup Animation */
+        @keyframes floatCashUp {
+            0% {
+                opacity: 0;
+                transform: translateY(14px) scale(0.85);
+            }
+            20% {
+                opacity: 1;
+                transform: translateY(0px) scale(1.1);
+            }
+            80% {
+                opacity: 1;
+                transform: translateY(-28px) scale(1);
+            }
+            100% {
+                opacity: 0;
+                transform: translateY(-44px) scale(0.95);
+            }
+        }
+        .animate-cash-popup {
+            animation: floatCashUp 1.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+
+        /* Dramatic Mission Passed Slam Entrance */
+        @keyframes missionSlam {
+            0% {
+                opacity: 0;
+                transform: scale(1.45) translateY(-18px);
+            }
+            65% {
+                opacity: 1;
+                transform: scale(0.97) translateY(2px);
+            }
+            100% {
+                opacity: 1;
+                transform: scale(1) translateY(0);
+            }
+        }
+        .animate-mission-slam {
+            animation: missionSlam 0.65s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+        }
+
+        /* Neon Pulse Glow on Action Button */
+        @keyframes neonPulse {
+            0%, 100% {
+                box-shadow: 0 0 22px rgba(255, 42, 133, 0.55), 0 0 44px rgba(0, 240, 255, 0.25);
+            }
+            50% {
+                box-shadow: 0 0 32px rgba(255, 42, 133, 0.85), 0 0 60px rgba(0, 240, 255, 0.45);
+            }
+        }
+        .btn-vice-glow {
+            animation: neonPulse 2.4s infinite ease-in-out;
+        }
+
+        @media print {
+            body * { visibility: hidden; }
+            #vip-keepsake-card, #vip-keepsake-card * { visibility: visible; }
+            #vip-keepsake-card {
+                position: fixed;
+                inset: 0;
+                width: 100%;
+                background: #090412 !important;
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+            .no-print { display: none !important; }
+        }
+    </style>
+</head>
+<body class="min-h-screen font-sans antialiased selection:bg-vice-pink selection:text-white overflow-x-hidden relative">
+
+    <!-- Subtle Scanline Overlay -->
+    <div class="fixed inset-0 vice-scanlines pointer-events-none z-30 opacity-40"></div>
+
+    <!-- Fullscreen Confetti & Cash Canvas -->
+    <canvas id="confetti-canvas" class="fixed inset-0 pointer-events-none z-50 w-full h-full"></canvas>
+
+    <!-- Toast Notifications -->
+    <div id="toast-container" class="fixed bottom-5 right-5 z-50 flex flex-col gap-2 pointer-events-none"></div>
+
+    <!-- Stylized Vice City / Leonida Dusk Skyline & Palm Silhouette Backdrop -->
+    <div class="fixed inset-x-0 bottom-0 pointer-events-none z-0 opacity-35 overflow-hidden">
+        <svg viewBox="0 0 1440 320" class="w-full h-48 sm:h-72 preserve-3d" preserveAspectRatio="none">
+            <defs>
+                <linearGradient id="skylineGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+                    <stop offset="0%" stop-color="#ff2a85" stop-opacity="0.35"/>
+                    <stop offset="55%" stop-color="#1e0b36" stop-opacity="0.9"/>
+                    <stop offset="100%" stop-color="#090412" stop-opacity="1"/>
+                </linearGradient>
+            </defs>
+            <!-- Sun Glow -->
+            <circle cx="1080" cy="180" r="110" fill="#ff9e00" opacity="0.22"/>
+            <circle cx="1080" cy="180" r="75" fill="#ff2a85" opacity="0.25"/>
+            <!-- City Skyline Blocks -->
+            <path fill="url(#skylineGrad)" d="M0,320 L0,230 L45,230 L45,190 L85,190 L85,245 L130,245 L130,150 L175,150 L175,210 L220,210 L220,170 L270,170 L270,250 L330,250 L330,130 L385,130 L385,220 L440,220 L440,180 L495,180 L495,260 L560,260 L560,145 L620,145 L620,235 L690,235 L690,165 L750,165 L750,240 L820,240 L820,120 L880,120 L880,215 L950,215 L950,175 L1010,175 L1010,250 L1140,250 L1140,160 L1200,160 L1200,225 L1270,225 L1270,185 L1340,185 L1340,240 L1440,240 L1440,320 Z"/>
+        </svg>
+    </div>
+
+    <!-- TOP GTA HUD HEADER BAR -->
+    <header class="sticky top-0 z-40 backdrop-blur-md bg-[#090412]/85 border-b border-vice-pink/30">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-2">
+            <!-- Vice City Logo Badge -->
+            <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-vice-pink via-vice-orange to-vice-cyan p-[2px] shadow-lg shadow-vice-pink/30">
+                    <div class="w-full h-full bg-[#090412] rounded-[10px] flex items-center justify-center">
+                        <span class="font-gta text-lg tracking-wider bg-gradient-to-r from-vice-cyan to-vice-pink bg-clip-text text-transparent">VI</span>
+                    </div>
+                </div>
+                <div>
+                    <div class="flex items-center gap-2">
+                        <span class="font-bebas text-xl sm:text-2xl tracking-widest text-white">LEONIDA // VICE QUOTA</span>
+                        <span class="hidden sm:inline-block px-2 py-0.5 text-[10px] font-mono font-bold uppercase rounded bg-vice-cyan/15 text-vice-cyan border border-vice-cyan/40">
+                            8,000 BD TARGET
+                        </span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right HUD Controls: Replay, Sound -->
+            <div class="flex items-center gap-2">
+                <button id="replay-btn" type="button" title="Reset back to 7,700 BD to replay"
+                    class="flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs font-bold uppercase tracking-wider bg-white/5 hover:bg-white/10 text-vice-gold border border-vice-gold/30 transition-all cursor-pointer">
+                    <i class="fa-solid fa-rotate-left"></i>
+                    <span class="hidden sm:inline">Reset 7,700</span>
+                </button>
+
+                <button id="audio-toggle" type="button" aria-label="Toggle Sound"
+                    class="flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs font-bold uppercase tracking-wider bg-white/5 hover:bg-white/10 text-vice-pink border border-vice-pink/30 transition-all cursor-pointer">
+                    <i id="audio-icon" class="fa-solid fa-volume-high"></i>
+                    <span id="audio-label" class="hidden md:inline">SFX ON</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- MAIN CONTENT CONTAINER -->
+    <main class="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 py-6 sm:py-10 space-y-8">
+
+        <!-- 1. GTA 6 VICE CITY CASH & QUOTA HUD STAGE -->
+        <section class="relative rounded-3xl bg-gradient-to-b from-[#16092b]/90 via-[#100620]/95 to-[#0b0416]/95 border-2 border-vice-pink/50 p-6 sm:p-10 shadow-[0_0_50px_rgba(255,42,133,0.2)] overflow-hidden">
+            
+            <!-- Neon Corner Accents -->
+            <div class="absolute top-0 left-0 w-24 h-24 bg-vice-cyan/15 blur-2xl pointer-events-none"></div>
+            <div class="absolute bottom-0 right-0 w-32 h-32 bg-vice-pink/20 blur-2xl pointer-events-none"></div>
+
+            <!-- Top Status Pill & Recipient Tag -->
+            <div class="flex flex-wrap items-center justify-between gap-3 mb-6">
+                <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-vice-pink/15 border border-vice-pink/40">
+                    <span id="status-dot" class="w-2.5 h-2.5 rounded-full bg-vice-orange animate-ping"></span>
+                    <span id="status-badge-text" class="font-mono text-xs font-extrabold uppercase tracking-widest text-vice-pink">
+                        FINAL SCORE INCOMING • 300 BD LEFT
+                    </span>
+                </div>
+
+                <div class="font-bebas text-lg sm:text-xl tracking-widest text-vice-cyan flex items-center gap-2">
+                    <i class="fa-solid fa-crown text-vice-gold text-sm"></i>
+                    <span>PLAYER: <span id="hud-player-name" class="text-white">GEORGE</span></span>
+                </div>
+            </div>
+
+            <!-- CENTER GTA MONEY HUD DISPLAY -->
+            <div class="relative text-center py-4 sm:py-6 space-y-2">
+                <p class="font-bebas text-xl sm:text-2xl tracking-[0.22em] text-slate-300 uppercase">
+                    VICE CITY QUOTA STASH
+                </p>
+
+                <!-- Rolling Cash Counter + Floating +300 BD Popup Container -->
+                <div class="relative inline-flex items-baseline justify-center">
+                    <div id="hud-cash-display" class="font-gta text-6xl sm:text-8xl md:text-9xl font-normal tracking-wide text-vice-green gta-outline tabular-nums">
+                        7,700 <span class="text-4xl sm:text-6xl text-emerald-300">BD</span>
+                    </div>
+
+                    <!-- Floating +300 BD Indicator Anchor -->
+                    <div id="cash-popup-anchor" class="absolute -top-6 -right-4 sm:-right-16 pointer-events-none"></div>
+                </div>
+
+                <!-- Target & Remaining Sub-readout -->
+                <div class="flex flex-wrap items-center justify-center gap-3 sm:gap-6 pt-2 font-mono text-xs sm:text-sm">
+                    <span class="px-3 py-1 rounded-lg bg-white/5 border border-white/10 text-slate-300">
+                        QUOTA GOAL: <strong class="text-vice-gold">8,000 BD</strong>
+                    </span>
+                    <span id="remaining-pill" class="px-3 py-1 rounded-lg bg-vice-orange/15 border border-vice-orange/40 text-vice-orange font-bold">
+                        REMAINING: 300 BD
+                    </span>
+                </div>
+            </div>
+
+            <!-- GTA QUOTA PROGRESS BAR -->
+            <div class="max-w-2xl mx-auto mt-4 mb-8 space-y-2">
+                <div class="flex justify-between items-end font-bebas tracking-wider text-base sm:text-lg">
+                    <span class="text-vice-cyan">QUOTA PROGRESS</span>
+                    <span id="hud-percent-label" class="font-mono text-sm sm:text-base font-extrabold text-vice-gold">96.25%</span>
+                </div>
+
+                <div class="relative h-6 w-full rounded-full bg-[#07020e] border border-white/15 p-1 overflow-hidden shadow-inner">
+                    <div id="hud-progress-bar"
+                        class="h-full rounded-full bg-gradient-to-r from-vice-cyan via-vice-pink to-vice-orange transition-all duration-700 ease-out relative"
+                        style="width: 96.25%;">
+                        <div class="absolute inset-0 bg-white/20 animate-pulse"></div>
+                    </div>
+                </div>
+
+                <div class="flex justify-between font-mono text-[11px] text-slate-400">
+                    <span>0 BD</span>
+                    <span>4,000 BD</span>
+                    <span class="text-vice-green font-bold">8,000 BD (100%)</span>
+                </div>
+            </div>
+
+            <!-- 2. PRIMARY TACTILE ACTION BUTTON: + ADD 300 BD -->
+            <div id="action-zone" class="flex flex-col items-center justify-center pt-2 space-y-3">
+                <button id="add-300-btn" type="button"
+                    class="btn-vice-glow group relative w-full sm:w-auto min-w-[290px] sm:min-w-[360px] px-8 py-5 rounded-2xl bg-gradient-to-r from-vice-pink via-[#ff4d6d] to-vice-orange hover:brightness-110 active:scale-95 transition-all cursor-pointer border-2 border-white/30">
+                    <div class="flex flex-col items-center">
+                        <span class="font-gta text-3xl sm:text-4xl tracking-wider text-white gta-outline flex items-center gap-3">
+                            <i class="fa-solid fa-sack-dollar text-vice-green group-hover:scale-110 transition-transform"></i>
+                            + ADD 300 BD
+                        </span>
+                        <span class="font-mono text-[11px] sm:text-xs font-bold uppercase tracking-widest text-white/95 mt-1">
+                            DEPOSIT FINAL 300 BD TO HIT 8,000 BD QUOTA
+                        </span>
+                    </div>
+                </button>
+                <p class="text-xs text-slate-400 font-medium">
+                    Tap the button above to lock in the final <span class="text-vice-green font-bold">300 BD</span>!
+                </p>
+            </div>
+
+            <!-- 3. MISSION PASSED / CONGRATULATIONS BANNER & VIP KEEPSAKE (Revealed upon hitting 8,000 BD) -->
+            <div id="mission-passed-section" class="hidden mt-6 pt-6 border-t border-vice-pink/30 space-y-6">
+                
+                <!-- Iconic GTA "MISSION PASSED!" Header -->
+                <div class="text-center space-y-2 animate-mission-slam">
+                    <div class="inline-flex items-center gap-2 px-4 py-1 rounded-full bg-vice-green/15 border border-vice-green/40 text-vice-green font-mono text-xs font-extrabold uppercase tracking-widest">
+                        <i class="fa-solid fa-check-double"></i> 8,000 BD QUOTA 100% ACHIEVED
+                    </div>
+
+                    <h1 class="font-gta text-6xl sm:text-8xl md:text-9xl gta-mission-text leading-none py-2">
+                        mission passed!
+                    </h1>
+
+                    <p class="font-bebas text-3xl sm:text-5xl tracking-[0.16em] text-vice-cyan gta-outline">
+                        Congrats George!
+                    </p>
+
+                    <!-- Classic GTA Stat Increases -->
+                    <div class="flex flex-wrap items-center justify-center gap-4 sm:gap-8 pt-2 font-gta text-2xl sm:text-3xl tracking-wider">
+                        <span class="text-vice-pink gta-outline">respect +100%</span>
+                    </div>
+                </div>
+
+                <!-- ROMANTIC VICE CITY VIP KEEPSAKE CARD -->
+                <div id="vip-keepsake-card" class="relative rounded-2xl bg-gradient-to-br from-[#1b0a33] via-[#120722] to-[#1f0928] border-2 border-vice-cyan/50 p-6 sm:p-8 shadow-2xl space-y-5">
+                    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-white/10 pb-4">
+                        <div>
+                            <span class="font-mono text-[11px] font-bold uppercase tracking-widest text-vice-pink">
+                                LEONIDA VIP ACHIEVEMENT PASS
+                            </span>
+                            <h2 class="font-bebas text-2xl sm:text-3xl tracking-wider text-white">
+                                OFFICIAL 8,000 BD QUOTA CRUSHER
+                            </h2>
+                        </div>
+                        <div class="px-3.5 py-1.5 rounded-xl bg-vice-green/15 border border-vice-green/40 font-mono text-sm font-extrabold text-vice-green self-start sm:self-center">
+                            8,000 / 8,000 BD
+                        </div>
+                    </div>
+
+                    <!-- Romantic Message -->
+                    <blockquote id="keepsake-message" class="text-lg sm:text-xl font-bold text-slate-100 leading-relaxed">
+                        "Congrats my nilla!"
+                    </blockquote>
+
+                    <!-- Redeemable Celebration Reward Ticket -->
+                    <div class="rounded-xl bg-gradient-to-r from-vice-pink/20 via-vice-orange/15 to-vice-cyan/20 border border-dashed border-vice-gold/60 p-4 flex items-center justify-between gap-4">
+                        <div class="flex items-center gap-3.5">
+                            <div class="w-11 h-11 rounded-xl bg-vice-gold/20 border border-vice-gold/50 flex items-center justify-center text-vice-gold text-lg shrink-0">
+                                <i class="fa-solid fa-cake-candles"></i>
+                            </div>
+                            <div>
+                                <p class="font-mono text-[10px] font-extrabold uppercase tracking-widest text-vice-gold">
+                                    PRIZE UNLOCKED • VIP CELEBRATION REWARD
+                                </p>
+                                <p id="keepsake-voucher" class="text-base sm:text-lg font-extrabold text-white mt-0.5">
+                                    Orangery Strawberry Gateau
+                                </p>
+                            </div>
+                        </div>
+                        <span class="hidden sm:inline-block font-bebas text-lg tracking-widest px-3 py-1 rounded bg-vice-pink text-white">
+                            UNLOCKED
+                        </span>
+                    </div>
+
+                    <!-- Footer Actions inside Keepsake -->
+                    <div class="no-print pt-2 flex flex-wrap items-center justify-between gap-3">
+                        <button id="confetti-burst-btn" type="button"
+                            class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl text-xs font-bold uppercase tracking-wider bg-vice-pink hover:bg-vice-pink/90 text-white shadow-lg shadow-vice-pink/30 transition-all cursor-pointer">
+                            <i class="fa-solid fa-fireworks"></i> Celebrate Again
+                        </button>
+
+                        <div class="flex flex-wrap items-center gap-2">
+                            <button id="copy-link-btn" type="button"
+                                class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl text-xs font-bold uppercase tracking-wider bg-vice-cyan/15 hover:bg-vice-cyan/25 text-vice-cyan border border-vice-cyan/40 transition-all cursor-pointer">
+                                <i class="fa-solid fa-link"></i> Copy Surprise Link
+                            </button>
+
+                            <button id="replay-celebration-btn" type="button"
+                                class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl text-xs font-bold uppercase tracking-wider bg-white/10 hover:bg-white/15 text-white border border-white/20 transition-all cursor-pointer">
+                                <i class="fa-solid fa-rotate-left"></i> Replay (+300 BD)
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Interactive Logic -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // --- STATE ---
+            const START_AMOUNT = 7700;
+            const ADD_STEP = 300;
+            const TARGET_QUOTA = 8000;
+
+            const state = {
+                currentAmount: START_AMOUNT,
+                completed: false,
+                soundEnabled: true,
+                name: 'George',
+                voucher: 'Orangery Strawberry Gateau',
+                message: 'Congrats my nilla!'
+            };
+
+            // --- ELEMENTS ---
+            const els = {
+                hudCashDisplay: document.getElementById('hud-cash-display'),
+                cashPopupAnchor: document.getElementById('cash-popup-anchor'),
+                hudProgressBar: document.getElementById('hud-progress-bar'),
+                hudPercentLabel: document.getElementById('hud-percent-label'),
+                remainingPill: document.getElementById('remaining-pill'),
+                statusBadgeText: document.getElementById('status-badge-text'),
+                statusDot: document.getElementById('status-dot'),
+                add300Btn: document.getElementById('add-300-btn'),
+                actionZone: document.getElementById('action-zone'),
+                missionPassedSection: document.getElementById('mission-passed-section'),
+
+                // Display
+                hudPlayerName: document.getElementById('hud-player-name'),
+                keepsakeMessage: document.getElementById('keepsake-message'),
+                keepsakeVoucher: document.getElementById('keepsake-voucher'),
+
+                // Controls
+                replayBtn: document.getElementById('replay-btn'),
+                replayCelebrationBtn: document.getElementById('replay-celebration-btn'),
+                confettiBurstBtn: document.getElementById('confetti-burst-btn'),
+                copyLinkBtn: document.getElementById('copy-link-btn'),
+                audioToggle: document.getElementById('audio-toggle'),
+                audioIcon: document.getElementById('audio-icon'),
+                audioLabel: document.getElementById('audio-label'),
+                toastContainer: document.getElementById('toast-container')
+            };
+
+            // --- TOAST HELPER ---
+            function showToast(msg, iconClass = 'fa-circle-check text-vice-green') {
+                const toast = document.createElement('div');
+                toast.className = 'flex items-center gap-2.5 px-4 py-3 rounded-xl bg-[#16092b]/95 border border-vice-pink/40 text-white text-xs font-bold shadow-2xl backdrop-blur-md transition-all duration-300';
+                toast.innerHTML = `<i class="fa-solid ${iconClass} text-sm"></i><span>${msg}</span>`;
+                els.toastContainer.appendChild(toast);
+                setTimeout(() => {
+                    toast.style.opacity = '0';
+                    toast.style.transform = 'translateY(8px)';
+                    setTimeout(() => toast.remove(), 300);
+                }, 3200);
+            }
+
+            // --- WEB AUDIO API: SYNTHWAVE MISSION PASSED FANFARE ---
+            let audioCtx = null;
+            function playMissionPassedAudio() {
+                if (!state.soundEnabled) return;
+                try {
+                    if (!audioCtx) {
+                        const AudioContext = window.AudioContext || window.webkitAudioContext;
+                        audioCtx = new AudioContext();
+                    }
+                    if (audioCtx.state === 'suspended') {
+                        audioCtx.resume();
+                    }
+
+                    const now = audioCtx.currentTime;
+
+                    // 1) Cash register chime
+                    [1046.5, 1318.5].forEach((freq, idx) => {
+                        const osc = audioCtx.createOscillator();
+                        const gain = audioCtx.createGain();
+                        osc.type = 'triangle';
+                        osc.frequency.setValueAtTime(freq, now + idx * 0.08);
+                        gain.gain.setValueAtTime(0.001, now + idx * 0.08);
+                        gain.gain.exponentialRampToValueAtTime(0.18, now + idx * 0.08 + 0.02);
+                        gain.gain.exponentialRampToValueAtTime(0.0001, now + idx * 0.08 + 0.35);
+                        osc.connect(gain);
+                        gain.connect(audioCtx.destination);
+                        osc.start(now + idx * 0.08);
+                        osc.stop(now + idx * 0.08 + 0.4);
+                    });
+
+                    // 2) Retro Vice City 80s Synth Chord Arpeggio
+                    const notes = [261.63, 329.63, 392.00, 523.25, 659.25, 783.99];
+                    notes.forEach((freq, i) => {
+                        const start = now + 0.25 + i * 0.11;
+                        const osc = audioCtx.createOscillator();
+                        const gain = audioCtx.createGain();
+                        osc.type = 'sawtooth';
+                        osc.frequency.setValueAtTime(freq, start);
+
+                        const filter = audioCtx.createBiquadFilter();
+                        filter.type = 'lowpass';
+                        filter.frequency.setValueAtTime(1800, start);
+
+                        gain.gain.setValueAtTime(0.001, start);
+                        gain.gain.exponentialRampToValueAtTime(0.12, start + 0.04);
+                        gain.gain.exponentialRampToValueAtTime(0.0001, start + 0.9);
+
+                        osc.connect(filter);
+                        filter.connect(gain);
+                        gain.connect(audioCtx.destination);
+
+                        osc.start(start);
+                        osc.stop(start + 0.95);
+                    });
+                } catch (e) {
+                    // Fail silently if browser blocks audio
+                }
+            }
+
+            // --- NEON VICE CITY CONFETTI ENGINE ---
+            const canvas = document.getElementById('confetti-canvas');
+            const ctx = canvas.getContext('2d');
+            let particles = [];
+            let animId = null;
+
+            function resizeCanvas() {
+                canvas.width = window.innerWidth;
+                canvas.height = window.innerHeight;
+            }
+            window.addEventListener('resize', resizeCanvas);
+            resizeCanvas();
+
+            const VICE_COLORS = ['#ff2a85', '#00f0ff', '#ff9e00', '#39ff14', '#ffd166', '#ffffff'];
+
+            function launchViceConfetti(count = 160) {
+                for (let i = 0; i < count; i++) {
+                    const fromLeft = i % 2 === 0;
+                    particles.push({
+                        x: fromLeft ? canvas.width * 0.15 : canvas.width * 0.85,
+                        y: canvas.height * 0.65,
+                        vx: (fromLeft ? 1 : -1) * (Math.random() * 11 + 3) + (Math.random() - 0.5) * 8,
+                        vy: -(Math.random() * 15 + 8),
+                        size: Math.random() * 8 + 5,
+                        color: VICE_COLORS[Math.floor(Math.random() * VICE_COLORS.length)],
+                        rotation: Math.random() * 360,
+                        vRot: (Math.random() - 0.5) * 14,
+                        shape: Math.random() > 0.35 ? 'rect' : 'circle',
+                        alpha: 1
+                    });
+                }
+                if (!animId) renderConfetti();
+            }
+
+            function renderConfetti() {
+                ctx.clearRect(0, 0, canvas.width, canvas.height);
+                particles.forEach((p) => {
+                    p.x += p.vx;
+                    p.y += p.vy;
+                    p.vy += 0.38; // gravity
+                    p.vx *= 0.985;
+                    p.rotation += p.vRot;
+                    if (p.y > canvas.height * 0.85) {
+                        p.alpha -= 0.025;
+                    }
+
+                    ctx.save();
+                    ctx.globalAlpha = Math.max(0, p.alpha);
+                    ctx.translate(p.x, p.y);
+                    ctx.rotate((p.rotation * Math.PI) / 180);
+                    ctx.fillStyle = p.color;
+                    if (p.shape === 'rect') {
+                        ctx.fillRect(-p.size / 2, -p.size / 4, p.size, p.size * 0.55);
+                    } else {
+                        ctx.beginPath();
+                        ctx.arc(0, 0, p.size / 2, 0, Math.PI * 2);
+                        ctx.fill();
+                    }
+                    ctx.restore();
+                });
+
+                particles = particles.filter((p) => p.alpha > 0 && p.y < canvas.height + 40);
+                if (particles.length > 0) {
+                    animId = requestAnimationFrame(renderConfetti);
+                } else {
+                    animId = null;
+                    ctx.clearRect(0, 0, canvas.width, canvas.height);
+                }
+            }
+
+            // --- FLOATING +300 BD GTA HUD POPUP ---
+            function spawnCashPopup() {
+                const popup = document.createElement('div');
+                popup.className = 'animate-cash-popup font-gta text-3xl sm:text-5xl text-vice-green gta-outline whitespace-nowrap';
+                popup.textContent = '+300 BD';
+                els.cashPopupAnchor.innerHTML = '';
+                els.cashPopupAnchor.appendChild(popup);
+            }
+
+            // --- SMOOTH ROLLING NUMBER ANIMATION ---
+            function animateCashRoll(fromVal, toVal, durationMs, onComplete) {
+                const startTime = performance.now();
+                function step(now) {
+                    const elapsed = now - startTime;
+                    const progress = Math.min(elapsed / durationMs, 1);
+                    // Ease out cubic
+                    const eased = 1 - Math.pow(1 - progress, 3);
+                    const currentVal = Math.round(fromVal + (toVal - fromVal) * eased);
+                    const pct = ((currentVal / TARGET_QUOTA) * 100).toFixed(2);
+                    const remaining = Math.max(0, TARGET_QUOTA - currentVal);
+
+                    els.hudCashDisplay.innerHTML = `${currentVal.toLocaleString()} <span class="text-4xl sm:text-6xl text-emerald-300">BD</span>`;
+                    els.hudProgressBar.style.width = `${Math.min(100, (currentVal / TARGET_QUOTA) * 100)}%`;
+                    els.hudPercentLabel.textContent = `${progress === 1 ? '100' : pct}%`;
+                    els.remainingPill.textContent = remaining === 0 ? 'QUOTA COMPLETE!' : `REMAINING: ${remaining.toLocaleString()} BD`;
+
+                    if (progress < 1) {
+                        requestAnimationFrame(step);
+                    } else if (typeof onComplete === 'function') {
+                        onComplete();
+                    }
+                }
+                requestAnimationFrame(step);
+            }
+
+            // --- ADD +300 BD & TRIGGER MISSION PASSED ---
+            function handleAdd300BD() {
+                if (state.completed) return;
+                state.completed = true;
+                state.currentAmount = TARGET_QUOTA;
+
+                els.add300Btn.disabled = true;
+                els.add300Btn.classList.add('opacity-60', 'pointer-events-none');
+
+                spawnCashPopup();
+                playMissionPassedAudio();
+
+                animateCashRoll(START_AMOUNT, TARGET_QUOTA, 750, () => {
+                    // Update top status badge
+                    els.statusDot.classList.remove('bg-vice-orange', 'animate-ping');
+                    els.statusDot.classList.add('bg-vice-green');
+                    els.statusBadgeText.textContent = 'MISSION PASSED • 8,000 BD QUOTA HIT';
+                    els.statusBadgeText.classList.remove('text-vice-pink');
+                    els.statusBadgeText.classList.add('text-vice-green');
+
+                    // Update remaining pill style
+                    els.remainingPill.className = 'px-3 py-1 rounded-lg bg-vice-green/15 border border-vice-green/40 text-vice-green font-bold';
+
+                    // Hide action button and reveal Mission Passed + VIP Keepsake
+                    els.actionZone.classList.add('hidden');
+                    els.missionPassedSection.classList.remove('hidden');
+
+                    launchViceConfetti(180);
+                });
+            }
+
+            // --- RESET BACK TO 7,700 BD ---
+            function resetTo7700() {
+                state.currentAmount = START_AMOUNT;
+                state.completed = false;
+
+                els.hudCashDisplay.innerHTML = `7,700 <span class="text-4xl sm:text-6xl text-emerald-300">BD</span>`;
+                els.hudProgressBar.style.width = '96.25%';
+                els.hudPercentLabel.textContent = '96.25%';
+                els.remainingPill.className = 'px-3 py-1 rounded-lg bg-vice-orange/15 border border-vice-orange/40 text-vice-orange font-bold';
+                els.remainingPill.textContent = 'REMAINING: 300 BD';
+
+                els.statusDot.classList.remove('bg-vice-green');
+                els.statusDot.classList.add('bg-vice-orange', 'animate-ping');
+                els.statusBadgeText.textContent = 'FINAL SCORE INCOMING • 300 BD LEFT';
+                els.statusBadgeText.classList.remove('text-vice-green');
+                els.statusBadgeText.classList.add('text-vice-pink');
+
+                els.cashPopupAnchor.innerHTML = '';
+                els.add300Btn.disabled = false;
+                els.add300Btn.classList.remove('opacity-60', 'pointer-events-none');
+                els.actionZone.classList.remove('hidden');
+                els.missionPassedSection.classList.add('hidden');
+
+                showToast('Reset to 7,700 BD — ready to hit 8,000 BD!', 'fa-rotate-left text-vice-gold');
+            }
+
+            // --- SYNC DISPLAY TEXT ---
+            function syncCustomText() {
+                els.hudPlayerName.textContent = state.name.toUpperCase();
+                els.keepsakeVoucher.textContent = state.voucher;
+                els.keepsakeMessage.textContent = `"${state.message}"`;
+            }
+
+            // --- HYDRATE FROM URL PARAMETERS (If shared via link) ---
+            function hydrateFromURL() {
+                const params = new URLSearchParams(window.location.search);
+                if (params.has('name')) state.name = params.get('name');
+                if (params.has('voucher')) state.voucher = params.get('voucher');
+                if (params.has('msg')) state.message = params.get('msg');
+                syncCustomText();
+            }
+
+            // --- EVENT BINDINGS ---
+            els.add300Btn.addEventListener('click', handleAdd300BD);
+            els.replayBtn.addEventListener('click', resetTo7700);
+            els.replayCelebrationBtn.addEventListener('click', resetTo7700);
+
+            els.confettiBurstBtn.addEventListener('click', () => {
+                launchViceConfetti(160);
+                playMissionPassedAudio();
+            });
+
+            els.audioToggle.addEventListener('click', () => {
+                state.soundEnabled = !state.soundEnabled;
+                els.audioIcon.className = state.soundEnabled ? 'fa-solid fa-volume-high' : 'fa-solid fa-volume-xmark';
+                els.audioLabel.textContent = state.soundEnabled ? 'SFX ON' : 'SFX OFF';
+                showToast(state.soundEnabled ? 'Vice City SFX enabled' : 'Sound effects muted', state.soundEnabled ? 'fa-volume-high text-vice-pink' : 'fa-volume-xmark text-slate-400');
+            });
+
+            els.copyLinkBtn.addEventListener('click', () => {
+                const shareUrl = new URL(window.location.href.split('?')[0]);
+
+                const textToCopy = `🌴💰 MISSION PASSED! ${state.message} You hit your 8,000 BD quota — Prize: ${state.voucher}! ❤️\nOpen your Vice City surprise: ${shareUrl.toString()}`;
+                const tempInput = document.createElement('textarea');
+                tempInput.value = textToCopy;
+                tempInput.style.position = 'fixed';
+                tempInput.style.left = '-9999px';
+                document.body.appendChild(tempInput);
+                tempInput.select();
+                try {
+                    document.execCommand('copy');
+                    showToast('Surprise link copied to clipboard! ❤️', 'fa-link text-vice-cyan');
+                } catch (err) {
+                    showToast('Copy failed — please copy URL from browser bar', 'fa-triangle-exclamation text-vice-orange');
+                }
+                document.body.removeChild(tempInput);
+            });
+
+            // Initialize
+            hydrateFromURL();
+        });
+    </script>
+</body>
+</html>
